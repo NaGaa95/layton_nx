@@ -19,7 +19,7 @@ endif
 TARGET		:=	layton_nx
 APP_TITLE	:=	Professor Layton CV HD
 APP_AUTHOR	:=	naga
-APP_VERSION	:=	1.0.5
+APP_VERSION	:=	1.0.6
 BUILD		:=	build
 SOURCES		:=	source
 DATA		:=	data
